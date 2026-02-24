@@ -1,0 +1,5 @@
+#!/bin/bash
+
+# HarmonyOS build wrapper script
+echo "HarmonyOS build system (hvigor)"
+echo "Please use DevEco Studio to build this project."
